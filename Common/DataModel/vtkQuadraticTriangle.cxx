@@ -237,7 +237,19 @@ int vtkQuadraticTriangle::TriangulateLocalIds(int vtkNotUsed(index), vtkIdList* 
 {
   // Create four linear triangles
   ptIds->SetNumberOfIds(12);
-  std::copy(&LinearTris[0][0], &LinearTris[0][0] + 12, ptIds->begin());
+  ptIds->SetId( 0, LinearTris[0][0]);
+  ptIds->SetId( 1, LinearTris[0][1]);
+  ptIds->SetId( 2, LinearTris[0][2]);
+  ptIds->SetId( 3, LinearTris[1][0]);
+  ptIds->SetId( 4, LinearTris[1][1]);
+  ptIds->SetId( 5, LinearTris[1][2]);
+  ptIds->SetId( 6, LinearTris[2][0]);
+  ptIds->SetId( 7, LinearTris[2][1]);
+  ptIds->SetId( 8, LinearTris[2][2]);
+  ptIds->SetId( 9, LinearTris[3][0]);
+  ptIds->SetId(10, LinearTris[3][1]);
+  ptIds->SetId(11, LinearTris[3][2]);
+  //std::copy(&LinearTris[0][0], &LinearTris[0][0] + 12, ptIds->begin());
   return 1;
 }
 

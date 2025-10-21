@@ -39,6 +39,8 @@ class vtkOverlayPass;
 class vtkRenderPassCollection;
 class vtkSequencePass;
 class vtkVolumetricPass;
+// Used by VisIt
+class vtkViewNodeFactory;
 
 class VTKRENDERINGRAYTRACING_EXPORT vtkOSPRayPass : public vtkRenderPass
 {
@@ -64,6 +66,11 @@ public:
    * Called by the internals of this class
    */
   virtual void RenderInternal(const vtkRenderState* s);
+
+  /**
+   * Called by VisIt
+   */
+  virtual vtkViewNodeFactory* GetViewNodeFactory();
 
   ///@{
   /**

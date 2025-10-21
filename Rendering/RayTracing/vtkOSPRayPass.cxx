@@ -417,6 +417,12 @@ void vtkOSPRayPass::RenderInternal(const vtkRenderState* s)
 }
 
 //------------------------------------------------------------------------------
+vtkViewNodeFactory* vtkOSPRayPass::GetViewNodeFactory()
+{
+  return this->Internal->Factory;
+}
+
+//------------------------------------------------------------------------------
 bool vtkOSPRayPass::IsSupported()
 {
   static bool detected = false;

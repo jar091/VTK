@@ -33,7 +33,7 @@ static const char* qt_key_to_key_sym(Qt::Key, Qt::KeyboardModifiers modifiers);
 
 // Tolerance used when truncating the device pixel ratio scaled
 // window size in calls to SetSize.
-const double QVTKInteractorAdapter::DevicePixelRatioTolerance = 1e-5;
+const double QVTKInteractorAdapter::DevicePixelRatioTolerance = 0.; //1e-5;
 
 QVTKInteractorAdapter::QVTKInteractorAdapter(QObject* parentObject)
   : QObject(parentObject)
